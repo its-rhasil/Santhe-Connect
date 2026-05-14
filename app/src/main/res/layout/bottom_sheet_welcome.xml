@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="28dp"
+    android:background="@android:color/white">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌾 Welcome to SantheConnect"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#1A1A1A"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Discover the soul of Karnataka"
+        android:textSize="15sp"
+        android:textColor="#888888"
+        android:layout_marginBottom="28dp"/>
+
+    <Button
+        android:id="@+id/btnCuisine"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🍽 Explore Local Cuisines"
+        android:textSize="16sp"
+        android:backgroundTint="#FF6F00"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnSanthe"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="🛒 Find Today's Santhe"
+        android:textSize="16sp"
+        android:backgroundTint="#2E7D32"/>
+
+</LinearLayout>
